@@ -39,7 +39,7 @@ export const skills: { category: string; code: string; items: Skill[] }[] = [
     ]
   },
 ];
-export type Item = { title: string; category: string; image?: string; };
+export type Item = { title: string; category: string; image?: string; issuer?: string; date?: string; link?: string };
 // image: path under /public, e.g. "/images/certificates/my-cert.png"
 export const certificates: Item[] = [
   { title: "SOS Volunteer", category: "Certificate", image: "/images/certificates/my-cert1.png" },
